@@ -1,0 +1,17 @@
+{
+    "language": "tr",
+    "theme": "dark_blue",
+    "download_dir": "downloads",
+    "max_concurrent_downloads": 3,
+    "ffmpeg_path": "",
+    "auto_check_updates": false,
+    "window": {
+        "width": 1280,
+        "height": 720,
+        "maximized": false
+    },
+    "download": {
+        "default_format": "mp4",
+        "default_quality": "best"
+    }
+}

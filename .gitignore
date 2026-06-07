@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Nuitka
+*.build/
+*.dist/
+*.onefile-build/
+FarzetkiDownloader.exe
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/*.log
+
+# FFmpeg binaries
+ffmpeg/*.exe
+ffmpeg/*.dll
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Downloads directory (runtime)
+downloads/
+
+# Config overrides (user-specific)
+config/user_config.json
+
+# Farzetki Special
+_FarzetkiDocs
